@@ -1,0 +1,49 @@
+Updated: July 24, 2026
+Effective: July 24, 2026
+
+Welcome to FilmMate (referred to as “the App”). Please read these Terms carefully before use. By downloading, installing, or using the App, you are deemed to have read and agreed to these Terms. If you do not agree, do not use the App.
+
+1. Service Description
+The App is an assistive tool for film photography enthusiasts. Main features include, but are not limited to:
+- Real-time metering and exposure recommendations based on the phone camera (including aperture-priority, shutter-priority, and manual modes);
+- Exposure compensation, ND, focal-length, and related assistive settings;
+- Camera and film stock list management, referencing parameters such as the selected body’s shutter range;
+- Film-look preview and other interface assistive displays.
+Specific features are as provided in the actual app version; we may optimize, adjust, add, or remove features.
+
+2. Nature of Metering Results
+1. Metering results are estimates based on the phone camera sensor, system exposure parameters, and algorithms, and are affected by device model, lens, metering mode, ambient light, highlight/shadow distribution, filters, and user operation.
+2. Phone metering cannot replace a professional incident or reflected light meter, and cannot guarantee exact consistency with film processing or scanning results.
+3. Exposure recommendations, over/underexposure cues, Sunny 16 references, and similar guidance are for reference only; final exposure decisions are yours.
+
+3. Acceptable Use
+You agree to:
+1. Use the App only for lawful, legitimate personal photography and learning purposes;
+2. Not reverse engineer, crack, or tamper with the App, or use it in ways that infringe others’ rights;
+3. Not use the App for illegal or prohibited activities;
+4. Understand and comply with laws and on-site rules at shooting locations.
+
+4. Accounts and Fees
+The current version does not require account registration. The App may be free, or some features may later be offered for a fee, via subscription, or in-app purchase; any fees will be clearly shown before purchase and subject to App Store rules.
+
+5. Intellectual Property
+Intellectual property in the App’s software, interface design, copy, icons, brand names, and similar materials belongs to the developer or rights holders. Camera/film illustrations in the catalog may come from publicly licensed sources or display materials within fair use; related rights belong to the original rights holders. Without permission, you may not copy, distribute, or sell the App or its content for commercial purposes.
+
+6. Disclaimers
+To the extent permitted by law:
+1. The developer is not liable for exposure, imaging, or other issues caused by metering error, device differences, environmental changes, improper operation, expired film, processing/scanning differences, or similar factors;
+2. The App is provided on an “as is” and “as available” basis, without warranty of being error-free, uninterrupted, or meeting all of your particular needs;
+3. The developer is not liable for any indirect, incidental, punitive, or consequential damages arising from use of or inability to use the App;
+4. Feature limitations caused by disabled system permissions, unsupported devices, or network issues (such as thumbnail load failures) do not constitute a breach.
+
+7. Third-Party Services and Links
+The App may load public-source thumbnails or include informational references to third parties. Third-party services are operated by their providers under their own terms and policies; the developer is not responsible for third-party content or services.
+
+8. Changes and Termination
+We may update these Terms and will notify you via in-app display or similar means. Continued use constitutes acceptance of the updated terms. We may reasonably restrict or terminate service for violative use.
+
+9. Governing Law and Dispute Resolution
+These Terms are governed by the laws of the People’s Republic of China (excluding conflict-of-law rules) as to formation, validity, interpretation, and dispute resolution. Disputes arising from these Terms shall first be resolved through friendly negotiation; if negotiation fails, they shall be submitted to a court of competent jurisdiction at the developer’s domicile.
+
+10. Contact Us
+If you have questions about these Terms, please contact us through the developer contact information shown on the App Store product page.
