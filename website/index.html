@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta_title">FilmMate — Film Light Meter</title>
+  <meta name="description" data-i18n="meta_description" content="FilmMate is a light meter for film photography: real-time EV, aperture/shutter priority, and camera & film management. Metering stays on your device." />
+  <meta property="og:title" data-i18n="og_title" content="FilmMate — Film Light Meter" />
+  <meta property="og:description" data-i18n="og_description" content="Load the film. Nail the frame. Real-time metering for film cameras." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand-mark" href="#top" aria-label="FilmMate">FilmMate</a>
+    <div class="header-end">
+      <nav class="site-nav">
+        <a href="#meter" data-i18n="nav_meter">Meter</a>
+        <a href="#gear" data-i18n="nav_gear">Gear</a>
+        <a href="#privacy-local" data-i18n="nav_privacy">Privacy</a>
+        <a class="nav-cta" href="#download" data-i18n="nav_get">Get the App</a>
+      </nav>
+      <label class="lang-wrap">
+        <span class="visually-hidden" data-i18n="lang_label">Language</span>
+        <select id="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <svg class="m6" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="36" y="58" width="248" height="118" rx="10" fill="#0f0f10" stroke="rgba(255,255,255,0.14)" />
+          <rect x="36" y="42" width="248" height="22" rx="4" fill="#0f0f10" stroke="rgba(255,255,255,0.1)" />
+          <rect x="42" y="168" width="236" height="12" rx="3" fill="#0f0f10" stroke="rgba(255,255,255,0.08)" />
+          <rect x="58" y="68" width="28" height="18" rx="2" fill="#1a1a1c" stroke="rgba(255,255,255,0.14)" />
+          <rect x="198" y="66" width="46" height="22" rx="2" fill="#1a1a1c" stroke="rgba(255,255,255,0.14)" />
+          <circle cx="160" cy="128" r="44" fill="#0a0a0b" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+          <circle cx="160" cy="128" r="36" stroke="rgba(150,150,150,0.45)" stroke-width="3" />
+          <circle class="lens-glass" cx="160" cy="128" r="24" fill="url(#glass)" />
+          <circle cx="214" cy="108" r="4.5" fill="#c71f24" />
+          <circle cx="64" cy="40" r="11" fill="#0f0f10" stroke="rgba(255,255,255,0.14)" />
+          <circle cx="112" cy="40" r="13" fill="#0f0f10" stroke="rgba(255,255,255,0.14)" />
+          <g transform="translate(218 36)">
+            <g class="lever">
+              <rect x="0" y="-4" width="52" height="10" rx="5" fill="#0f0f10" stroke="rgba(255,255,255,0.14)" />
+              <circle cx="0" cy="1" r="7" fill="#0f0f10" stroke="rgba(255,255,255,0.14)" />
+            </g>
+          </g>
+          <circle cx="284" cy="40" r="7" fill="#0f0f10" stroke="rgba(255,255,255,0.14)" />
+          <g class="film-strip">
+            <rect x="50" y="118" width="220" height="22" rx="2" fill="#1c1610" opacity="0.9" />
+            <g class="sprockets">
+              <rect x="62" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="78" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="94" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="110" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="126" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="142" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="158" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="174" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="190" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="206" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="222" y="121" width="4" height="3" rx="0.5" fill="#000" />
+              <rect x="238" y="121" width="4" height="3" rx="0.5" fill="#000" />
+            </g>
+          </g>
+          <defs>
+            <radialGradient id="glass" cx="0.38" cy="0.32" r="0.7">
+              <stop offset="0%" stop-color="rgba(90,120,140,0.55)" />
+              <stop offset="100%" stop-color="rgba(10,12,14,0.95)" />
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="hero-copy">
+        <p class="brand-hero">FilmMate</p>
+        <h1 data-i18n="hero_h1">Load the film. Nail the frame.</h1>
+        <p class="hero-lede" data-i18n="hero_lede">Real-time metering built for film cameras. Aperture, shutter, and film ISO—figured out before you press the shutter.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download" data-i18n="hero_cta_store">Get on the App Store</a>
+          <a class="btn btn-ghost" href="#meter" data-i18n="hero_cta_more">See what it does</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="meter" class="section section-meter">
+      <div class="section-inner">
+        <p class="eyebrow" data-i18n="meter_eyebrow">Live metering</p>
+        <h2 data-i18n="meter_h2">See the light—don’t guess it</h2>
+        <p class="lede" data-i18n="meter_lede">Use the rear camera to read ambient brightness, calculate EV100, and show over/underexposure cues. Tap the viewfinder to move the metering point.</p>
+        <ul class="feature-list">
+          <li>
+            <strong data-i18n="meter_f1_t">Average · Center · Spot</strong>
+            <span data-i18n="meter_f1_d">Cycle three metering modes. Center-weighted emphasizes the middle of the frame.</span>
+          </li>
+          <li>
+            <strong data-i18n="meter_f2_t">Meter lock</strong>
+            <span data-i18n="meter_f2_d">Lock the reading so exposure doesn’t drift while you recompose.</span>
+          </li>
+          <li>
+            <strong data-i18n="meter_f3_t">Sunny 16 reference</strong>
+            <span data-i18n="meter_f3_d">Match classic daylight steps—sunny, overcast, shade, and more.</span>
+          </li>
+        </ul>
+      </div>
+      <aside class="meter-panel" aria-hidden="true">
+        <div class="meter-chip live">LIVE</div>
+        <p class="meter-ev"><span>EV100</span><em>12.4</em></p>
+        <p class="meter-status ok" data-i18n="panel_status">Normal</p>
+        <div class="meter-modes">
+          <span data-i18n="panel_avg">Avg</span>
+          <span class="on" data-i18n="panel_center">Center</span>
+          <span data-i18n="panel_spot">Spot</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section section-exposure">
+      <div class="section-inner wide">
+        <p class="eyebrow" data-i18n="exp_eyebrow">Exposure control</p>
+        <h2 data-i18n="exp_h2">Shoot the way you already think</h2>
+        <p class="lede" data-i18n="exp_lede">Aperture priority, shutter priority, or manual. Compensation, ND, and focal length are adjustable—and suggested shutters respect your body’s range.</p>
+        <div class="exposure-grid">
+          <div>
+            <h3 data-i18n="exp_1_t">Aperture / shutter / manual</h3>
+            <p data-i18n="exp_1_d">Hold one side; solve the other—or set both yourself.</p>
+          </div>
+          <div>
+            <h3 data-i18n="exp_2_t">±3 EV compensation</h3>
+            <p data-i18n="exp_2_d">Third-stop steps to protect highlights or lift shadows.</p>
+          </div>
+          <div>
+            <h3 data-i18n="exp_3_t">ND 0–10 stops</h3>
+            <p data-i18n="exp_3_d">Fold filter density into the exposure suggestion.</p>
+          </div>
+          <div>
+            <h3 data-i18n="exp_4_t">Focal length assist</h3>
+            <p data-i18n="exp_4_d">Tune for the lens you’re on, and lock the reading when needed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gear" class="section section-gear">
+      <div class="section-inner">
+        <p class="eyebrow" data-i18n="gear_eyebrow">Cameras & film</p>
+        <h2 data-i18n="gear_h2">Your body and this roll</h2>
+        <p class="lede" data-i18n="gear_lede">Add the film cameras and stocks you use. Switch them on the meter; optionally sync ISO to the active film. Suggested shutters stay within the body’s range.</p>
+        <ul class="feature-list">
+          <li>
+            <strong data-i18n="gear_f1_t">Brand catalogs</strong>
+            <span data-i18n="gear_f1_d">Pick models from camera and film brand lists to build your library.</span>
+          </li>
+          <li>
+            <strong data-i18n="gear_f2_t">Shutter range</strong>
+            <span data-i18n="gear_f2_d">Respect shortest/longest speeds and flash sync.</span>
+          </li>
+          <li>
+            <strong data-i18n="gear_f3_t">Film ISO</strong>
+            <span data-i18n="gear_f3_d">Color negative, B&W, slide, cinema—carry ISO into the meter.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="privacy-local" class="section section-privacy">
+      <div class="section-inner">
+        <p class="eyebrow" data-i18n="local_eyebrow">On-device first</p>
+        <h2 data-i18n="local_h2">Metering stays on your phone</h2>
+        <p class="lede" data-i18n="local_lede">Brightness and exposure math run locally. Metering frames aren’t uploaded. No account, no ads, no analytics SDK.</p>
+        <p class="fineprint" data-i18n-html="local_fine" data-i18n-link="privacy_policy" data-i18n-href="privacy.html"></p>
+      </div>
+    </section>
+
+    <section id="download" class="section section-download">
+      <div class="section-inner center">
+        <p class="brand-hero compact">FilmMate</p>
+        <h2 data-i18n="dl_h2">Pocket metering for film</h2>
+        <a class="btn btn-primary btn-lg" href="https://apps.apple.com/" rel="noopener" id="app-store-link" data-i18n="dl_cta">
+          Coming to the App Store
+        </a>
+        <p class="fineprint" data-i18n="dl_fine">Phone metering varies by device and conditions. Results are a guide—not a substitute for a dedicated light meter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="brand-mark">FilmMate</span>
+      <span class="footer-cn" data-i18n="footer_subtitle">Film companion</span>
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a>
+      <a href="terms.html" data-i18n="terms_of_use">Terms of Use</a>
+    </div>
+    <p class="footer-copy" data-i18n="footer_copy">© 2026 FilmMate</p>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

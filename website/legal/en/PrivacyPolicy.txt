@@ -1,0 +1,50 @@
+Updated: July 24, 2026
+Effective: July 24, 2026
+
+FilmMate (referred to as “the App”) is provided by the developer. We value your privacy. This policy explains how the App collects, uses, stores, and protects related information.
+
+1. Information We Process
+1. Camera and Metering Data
+To provide real-time light metering, the App uses the device’s rear camera after you grant permission, reads scene brightness and system auto-exposure parameters (such as ISO, shutter speed, and aperture), and calculates EV, exposure recommendations, and exposure status cues on device. This processing is performed locally only; metering frames and exposure parameters are not uploaded.
+
+2. Content You Save
+Cameras and film stocks you add, as well as metering preferences (such as default metering mode, aperture/shutter settings, exposure compensation, ND, and focal-length-related settings), are stored on your device (for example via system local storage). This content is used for in-app display and calculations and is not automatically synced to our servers.
+
+3. Catalog Images (Optional Network Loading)
+Camera and film lists may show product illustrations. Illustrations preferentially use built-in app resources; if no local image is available, the App may load thumbnails from public image sources (such as Wikimedia Commons) based on a built-in catalog, solely for interface display. This process is not linked to an account and is not used to identify you personally.
+
+4. Information We Do Not Actively Collect
+The App does not require account registration and does not collect names, phone numbers, email addresses, precise location, contacts, photo library write content, or payment information. The current version does not integrate third-party advertising or behavioral analytics SDKs.
+
+2. Purposes of Use
+We use the information above only to:
+- Provide and improve metering, exposure recommendations, and framing assistance;
+- Save and display your cameras, film stocks, and preferences;
+- Display camera/film illustrations in the interface;
+- Fulfill obligations required by applicable laws and regulations.
+
+3. Storage, Sharing, and Cross-Border Transfer
+1. Metering-related data and your lists and settings are stored locally on your device by default. After uninstalling the App or clearing app data, local data is typically deleted (subject to system behavior).
+2. We do not sell your personal information to third parties.
+3. Except for loading public-source thumbnails as described in this policy, the current version of the App does not upload metering data or your camera/film lists to developer servers. If future features involve additional network transmission, we will update this policy and provide notice as required by law.
+4. If you use system-level backup (such as iCloud Backup), local app data may be handled according to the system’s backup policies, which are subject to Apple’s applicable policies.
+
+4. Permissions
+1. Camera permission: Used for metering. You may disable it at any time in system settings; metering will be unavailable if disabled.
+2. Network permission: May be used only when loading catalog thumbnails and similar display resources; not used to upload metering data.
+
+5. Minors
+If you are a minor, please read this policy and use the App under the guidance of a guardian.
+
+6. Your Choices and Rights
+You may:
+- Delete cameras or film stocks you have added within the App;
+- Disable camera permission in system settings;
+- Uninstall the App to clear local app data.
+To exercise rights regarding personal information processing as provided by applicable laws and regulations, contact us using the methods stated in this policy.
+
+7. Policy Updates
+We may revise this policy from time to time. After an update, the revised content will be shown in the App and indicated by the updated date. For material changes, we will provide more prominent notice. Continued use of the App means you acknowledge the updated policy.
+
+8. Contact Us
+If you have questions, comments, or complaints about this policy, please contact us through the developer contact information shown on the App Store product page.

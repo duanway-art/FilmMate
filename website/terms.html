@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="legal_terms_title">Terms of Use</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand-mark" href="index.html">FilmMate</a>
+    <label class="lang-wrap">
+      <span class="visually-hidden" data-i18n="lang_label">Language</span>
+      <select id="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+      </select>
+    </label>
+  </header>
+  <article class="legal-page">
+    <a class="legal-back" href="index.html" data-i18n="legal_back">← Back to home</a>
+    <h1 data-i18n="legal_terms_title">Terms of Use</h1>
+    <pre id="legal-body">Loading…</pre>
+  </article>
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a>
+      <a href="terms.html" data-i18n="terms_of_use">Terms of Use</a>
+      <a href="index.html">FilmMate</a>
+    </div>
+    <p class="footer-copy" data-i18n="footer_copy">© 2026 FilmMate</p>
+  </footer>
+  <script src="i18n.js"></script>
+  <script src="legal.js"></script>
+</body>
+</html>
