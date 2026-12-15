@@ -1,20 +1,26 @@
-Updated: July 24, 2026
+Updated: December 15, 2026
 Effective: July 24, 2026
 
 FilmMate (referred to as “the App”) is provided by the developer. We value your privacy. This policy explains how the App collects, uses, stores, and protects related information.
 
 1. Information We Process
 1. Camera and Metering Data
-To provide real-time light metering, the App uses the device’s rear camera after you grant permission, reads scene brightness and system auto-exposure parameters (such as ISO, shutter speed, and aperture), and calculates EV, exposure recommendations, and exposure status cues on device. This processing is performed locally only; metering frames and exposure parameters are not uploaded.
+To provide real-time light metering, the App uses the device’s rear camera after you grant permission, reads scene brightness and system auto-exposure parameters (such as ISO, shutter speed, and aperture), and calculates EV, exposure recommendations, and exposure status cues on device. This processing is performed locally only; metering frames and exposure parameters are not sent to the developer.
 
 2. Content You Save
 Cameras and film stocks you add, as well as metering preferences (such as default metering mode, aperture/shutter settings, exposure compensation, ND, and focal-length-related settings), are stored on your device (for example via system local storage). This content is used for in-app display and calculations and is not automatically synced to our servers.
+
+In 2.0.0 you can create rolls and log frames. Camera, film, date, frame number, exposure settings and notes are saved locally. By default, logging does not capture an image or location. In roll details you can edit records, undo the last frame or delete a roll. Removing gear from favorites does not erase existing records. Photo credit and license links open third-party sites.
+
+You can enable a small reference image when logging a frame or select individual images in the system picker. FilmMate keeps previews, leaves originals unchanged and can create a JPEG copy with exposure metadata. Location is requested only when you add it to a frame. A map can display saved coordinates. You can remove attachments and revoke permissions in Settings.
+If you choose a sync folder, the Files provider you select (such as iCloud Drive) receives your rolls, linked camera profiles, previews and saved locations. Edits and deletions sync. Disconnecting does not delete those files. Manage them in Files. A previous journal may remain on this device for recovery. Backups, CSV and PDF exports may contain private details. Share them carefully.
+Widgets use a shared on-device container for the film name and remaining count. The paired watch can request readings and change the metering lock. Live Activities and optional notifications can display timer information on the Lock Screen.
 
 3. Catalog Images (Optional Network Loading)
 Camera and film lists may show product illustrations. Illustrations preferentially use built-in app resources; if no local image is available, the App may load thumbnails from public image sources (such as Wikimedia Commons) based on a built-in catalog, solely for interface display. This process is not linked to an account and is not used to identify you personally.
 
 4. Information We Do Not Actively Collect
-The App does not require account registration and does not collect names, phone numbers, email addresses, precise location, contacts, photo library write content, or payment information. The current version does not integrate third-party advertising or behavioral analytics SDKs.
+The App does not require account registration and does not collect names, phone numbers, email addresses, contacts, photo library write content, or payment information. The current version does not integrate third-party advertising or behavioral analytics SDKs.
 
 2. Purposes of Use
 We use the information above only to:

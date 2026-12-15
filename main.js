@@ -1,40 +1,28 @@
 (() => {
-  window.FilmMateI18n.init();
+  const i18n = window.FilmMateI18n;
+  // Keep the visitor's storefront when switching the page language.
+  const defaultRegions = { en: "us", "zh-Hans": "cn", "zh-Hant": "tw", ja: "jp", ko: "kr" };
+  function storefront(locale) {
+    try {
+      if (Intl.DateTimeFormat().resolvedOptions().timeZone === "Asia/Shanghai") return "cn";
+      const region = new Intl.Locale(navigator.language).region?.toLowerCase();
+      if (region && /^[a-z]{2}$/.test(region)) return region;
+    } catch (_) {}
+    return defaultRegions[locale] || "us";
+  }
 
-  const link = document.getElementById("app-store-link");
-  if (link && link.getAttribute("href") === "https://apps.apple.com/") {
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
-      const prevKey = "dl_cta";
-      link.textContent = window.FilmMateI18n.t("dl_waiting");
-      window.setTimeout(() => {
-        link.textContent = window.FilmMateI18n.t(prevKey);
-      }, 1800);
+  function showScreens(locale) {
+    document.querySelectorAll("[data-screen]").forEach((img) => {
+      const name = img.dataset.screen;
+      img.src = `images/${locale}/${name}.${name === "watch" ? "png" : "jpg"}`;
     });
   }
 
-  const nodes = document.querySelectorAll(".section-inner, .meter-panel, .exposure-grid > div");
-  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    return;
-  }
-
-  nodes.forEach((el) => {
-    el.style.opacity = "0";
-    el.style.transform = "translateY(16px)";
-    el.style.transition = "opacity 0.7s ease, transform 0.7s ease";
+  i18n.init();
+  const store = storefront(i18n.locale);
+  document.querySelectorAll("[data-store]").forEach((link) => {
+    link.href = `https://apps.apple.com/${store}/app/id6794249397`;
   });
-
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.style.opacity = "1";
-        entry.target.style.transform = "translateY(0)";
-        io.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
-  );
-
-  nodes.forEach((el) => io.observe(el));
+  showScreens(i18n.locale);
+  window.addEventListener("filmmate:locale", ({ detail }) => showScreens(detail.locale));
 })();
